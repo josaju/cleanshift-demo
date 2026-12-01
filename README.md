@@ -23,4 +23,4 @@ Tailwind CSS
 
 Huomioitavaa
 
-Kaikki työntekijät, työvuorot ja kohteet ovat kuvitteellisia. Sovellus ei käytä oikeita henkilötietoja eikä yhteyksiä ulkoisiin järjestelmiin.
+Kaikki työntekijät ja työvuorot ovat kuvitteellisia. Sovellus ei käytä oikeita henkilötietoja eikä yhteyksiä ulkoisiin järjestelmiin.
