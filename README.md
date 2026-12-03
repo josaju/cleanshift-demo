@@ -21,6 +21,19 @@ TypeScript
 Vite
 Tailwind CSS
 
+Jatkokehitys
+Mahdollisia jatkokehitysideoita:
+
+Työntekijöiden työtilojen mallintaminen tarkemmin (työssä, saatavilla, sairaana).
+Vuorojen suodatus päivämäärän tai kohteen perusteella.
+Työntekijöiden osaamisten hallinta käyttöliittymän kautta.
+Vuorojen automaattinen optimointi työntekijöiden saatavuuden perusteella.
+Pysyvä tietojen tallennus esimerkiksi PostgreSQL- tai Supabase-tietokantaan.
+Käyttäjähallinta ja kirjautuminen työnjohdolle.
+Raporttinäkymä poissaoloista ja vuoromuutoksista.
+Mobiiliystävällinen käyttöliittymä kenttäkäyttöä varten.
+Ilmoitukset korvaaville työntekijöille sähköpostitse tai tekstiviestillä.
+
 Huomioitavaa
 
 Kaikki työntekijät ja työvuorot ovat kuvitteellisia. Sovellus ei käytä oikeita henkilötietoja eikä yhteyksiä ulkoisiin järjestelmiin.
