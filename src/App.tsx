@@ -72,7 +72,11 @@ const [showReplacements, setShowReplacements] =
           {allShifts.map((shift) => (
             <div
               key={shift.id}
-              onClick={() => setSelectedShift(shift)}
+              onClick={() => {
+                setSelectedShift(shift);
+                setShowReplacements(false);
+                setSuccessMessage("");
+              }}
               className={`mb-3 cursor-pointer rounded-lg border p-3 transition-all hover:border-blue-400 hover:bg-blue-50 ${
                 selectedShift.id === shift.id
                   ? "border-blue-500 bg-blue-50"
@@ -191,7 +195,7 @@ const [showReplacements, setShowReplacements] =
                       employeeId: employee.id,
                     });
                     setSuccessMessage(
-                      `Vuoro siirretty onnistuneesti ${employee.name}lle`
+                      `Vuoro siirretty onnistuneesti ${employee.name}`
                     );
 
                     setShowReplacements(false);
